@@ -33,7 +33,7 @@ Análisis con microdatos de la EPH (INDEC): empleo, desocupación e ingresos rea
 - [Sistema de Cine](https://github.com/Fer-DeLeon/Sistema_de_Cine): aplicación de escritorio en **Java** con JavaFX, patrón MVC y serialización.
 - [Expediciones Espaciales](https://github.com/Fer-DeLeon/Expediciones_Espaciales): POO en **Java** con herencia, interfaces, clases abstractas, excepciones propias y UML.
 - [Gestión de Datos de Estudiantes](https://github.com/Fer-DeLeon/Gestion_Datos_Estudiantes): procesamiento de calificaciones en **Python** con algoritmos de ordenamiento y búsqueda.
-- - [Batalla Naval](https://github.com/Fer-DeLeon/Juego_Batalla_Naval): videojuego en **Python** con Pygame, tableros escalables de 10x10 a 40x40 y tabla de mejores puntajes en JSON.
+- [Batalla Naval](https://github.com/Fer-DeLeon/Juego_Batalla_Naval): videojuego en **Python** con Pygame, tableros escalables de 10x10 a 40x40 y tabla de mejores puntajes en JSON.
 
 ---
 
