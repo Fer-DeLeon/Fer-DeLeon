@@ -1,48 +1,50 @@
-# Fernando De Leon
+# Hola, soy Fernando De León.
 
-### Desarrollador en formación | Lic. en Organización y Gestión Educativa | Prof. de Matemática
+### Desarrollador Full Stack Jr y Analista de Datos · Técnico Universitario en Programación (UTN)
 
-Soy un profesional con más de 10 años de experiencia en el ámbito educativo, habiendo desempeñado roles como **Docente de Matemática** y **Director de Nivel Secundario**. Actualmente, estoy canalizando mi capacidad analítica y de gestión hacia el desarrollo de software, cursando la **Tecnicatura Universitaria en Programación en la UTN Avellaneda**.
+Me recibí de Técnico Universitario en Programación en la UTN (Facultad Regional Avellaneda) en 2026. Desarrollo aplicaciones web y móviles con **Angular, TypeScript, Node.js y NestJS**, y analizo datos con **SQL, R y Python**.
 
----
+Vengo de 11 años en educación, como Profesor de Matemática y Director de una escuela secundaria. De esa etapa traigo el pensamiento analítico, la costumbre de decidir a partir de datos y la experiencia de coordinar equipos.
 
-## Sobre mí
-- **Formación:** Profesorado de Educación Secundaria en Matemática (Dic 2015). Licenciado en Organización y Gestión Educativa (Feb 2025).
-- **Actualidad:** Estudiante de 2do año en la Tecnicatura Universitaria en Programación (UTN).
-- **Background:** 4 años liderando instituciones educativas, lo que me brindó habilidades en gestión de proyectos, resolución de conflictos y liderazgo de equipos.
-- **Fortaleza:** El pensamiento lógico-matemático aplicado a la eficiencia del código.
+📫 [LinkedIn](https://www.linkedin.com/in/fernando-nicolas-de-leon) · [fernandondeleon@gmail.com](mailto:fernandondeleon@gmail.com)
 
 ---
 
-## Stack Tecnológico
-- **Backend & Bases de Datos:** Node.js, Express, APIs REST, SQL (MySQL), NoSQL (MongoDB), Sequelize (ORM).
-- **Frontend:** JavaScript (ES6+, Fetch API asíncrono), HTML, CSS, motores de plantillas (EJS).
-- **Lenguajes Core:** Java, Python.
-- **Arquitectura y Herramientas:** Patrón MVC, Git/GitHub, Metodologías Ágiles (Kanban/Scrum), UML, Power BI.
+## Proyectos destacados
+
+### 🎬 [Cine Ocio](https://github.com/Fer-DeLeon/cine-ocio) · [Demo](https://proyecto-cine-jet.vercel.app)
+Venta de entradas de cine: butacas en tiempo real, entradas en PDF con QR, roles y permisos configurables, lista de espera con notificaciones push y reportes de facturación.
+`Angular` `TypeScript` `Supabase` `PostgreSQL` `PWA`
+
+### ⚽ [Solo Fútbol](https://github.com/Fer-DeLeon/solo-futbol) · [Demo](https://fernando-deleon-tp2-prog4-2026-c2.onrender.com)
+Red social full stack con API REST propia: autenticación JWT, rutas protegidas por rol, publicaciones con imágenes, likes, comentarios y estadísticas con agregaciones de MongoDB.
+`NestJS` `Angular` `MongoDB` `Node.js` `JWT`
+
+### 🍽️ [Bodesur](https://github.com/Fer-DeLeon/bodesur)
+App móvil de gestión integral de un restaurante: lista de espera por QR, pedidos a cocina y barra, chat con el mozo, pagos, reservas y delivery con mapa. **Lideré un equipo de 4 desarrolladores.**
+`Angular` `Capacitor` `Firebase` `Android/iOS`
+
+### 📊 [Mercado laboral argentino 2016–2025](https://github.com/Fer-DeLeon/analisis-eph-mercado-laboral)
+Análisis con microdatos de la EPH (INDEC): empleo, desocupación e ingresos reales en GBA y Gran Córdoba, y un modelo de regresión para imputar ingresos no declarados (R² de 0,32 en prueba).
+`R` `dplyr` `ggplot2` `Estadística` `Regresión lineal`
+
+### Otros proyectos
+- [Sistema de Cine](https://github.com/Fer-DeLeon/Sistema_de_Cine): aplicación de escritorio en **Java** con JavaFX, patrón MVC y serialización.
+- [Expediciones Espaciales](https://github.com/Fer-DeLeon/Expediciones_Espaciales): POO en **Java** con herencia, interfaces, clases abstractas, excepciones propias y UML.
+- [Gestión de Datos de Estudiantes](https://github.com/Fer-DeLeon/Gestion_Datos_Estudiantes): procesamiento de calificaciones en **Python** con algoritmos de ordenamiento y búsqueda.
 
 ---
 
-## Proyectos Destacados
+## Tecnologías
 
-### [Sistema de Gestión de Cine](https://github.com/Fer-DeLeon/Sistema_de_Cine.git)
-Desarrollo modular en **Java** bajo el patrón **MVC**.
-- Interfaz gráfica interactiva con **JavaFX**.
-- Gestión de persistencia mediante **serialización**.
-- Lógica matricial para la administración de butacas en tiempo real.
+**Lenguajes:** TypeScript · JavaScript · Python · Java · SQL · R · HTML · CSS
 
-### [Sistema de Expediciones Espaciales](https://github.com/Fer-DeLeon/Expediciones_Espaciales.git)
-Aplicación de **POO avanzada** en **Java**.
-- Implementación de herencia, interfaces, enums y clases abstractas.
-- Sistema de **excepciones personalizadas** para robustez del software.
-- Modelado previo mediante diagramas de clases **UML**.
+**Frontend:** Angular · Tailwind CSS · PWA · Capacitor · Chart.js
 
-### [Sistema de Gestión Académica](https://github.com/Fer-DeLeon/Gestion_Datos_Estudiantes.git)
-Proyecto inicial en **Python**.
-- Procesamiento de datos mediante **matrices y listas paralelas**.
-- Algoritmos de ordenamiento y búsqueda documentados.
+**Backend:** Node.js · NestJS · Express · API REST · JWT
 
----
+**Bases de datos:** PostgreSQL · MySQL · MongoDB · Firebase · Supabase
 
-## Contacto
-- [LinkedIn](https://www.linkedin.com/in/fernando-nicolas-de-leon/)
-- [Email](fernandondeleon@gmail.com)
+**Datos:** R (tidyverse) · Pandas · NumPy · Excel · Power BI
+
+**Herramientas:** Git · GitHub · Vercel · Render · Postman · Scrum · Kanban · UML
