@@ -29,6 +29,7 @@ Análisis con microdatos de la EPH (INDEC): empleo, desocupación e ingresos rea
 `R` `dplyr` `ggplot2` `Estadística` `Regresión lineal`
 
 ### Otros proyectos
+- [Project Cars](https://github.com/Fer-DeLeon/project-cars): autoservicio de venta de vehículos con **Node.js, Express, Sequelize y MySQL**, ticket en PDF y reporte de ventas en Excel.
 - [Sistema de Cine](https://github.com/Fer-DeLeon/Sistema_de_Cine): aplicación de escritorio en **Java** con JavaFX, patrón MVC y serialización.
 - [Expediciones Espaciales](https://github.com/Fer-DeLeon/Expediciones_Espaciales): POO en **Java** con herencia, interfaces, clases abstractas, excepciones propias y UML.
 - [Gestión de Datos de Estudiantes](https://github.com/Fer-DeLeon/Gestion_Datos_Estudiantes): procesamiento de calificaciones en **Python** con algoritmos de ordenamiento y búsqueda.
